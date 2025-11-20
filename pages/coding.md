@@ -5,6 +5,11 @@
 
 A browser game for learning and visualizing git commands.
 
+## [Red Reference](https://www.red-by-example.org/)
+[Archived Link](https://web.archive.org/web/20250804120632/https://www.red-by-example.org/)
+
+An online reference for the Red coding language.
+
 ## [Scratch](https://scratch.mit.edu/)
 [Archived Link](https://web.archive.org/web/20240107012925/https://scratch.mit.edu/)
 
