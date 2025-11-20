@@ -24,3 +24,8 @@ A Tech/House mix I enjoy made by my cousin CJ!
 [Archived Link](https://web.archive.org/web/20240229180044/https://www.sakuraofamerica.com/product/koi-water-color-field-sketch-kit/)
 
 A travel watercolor kit that I enjoy using.
+
+## [Origami Animals - Birds - Origami Dove](https://origami.guide/origami-animals/origami-birds/origami-dove/)
+[Archived Link](https://web.archive.org/web/20251117194650/https://origami.guide/origami-animals/origami-birds/origami-dove/)
+
+A guide to folding an Orgigami Dove.
