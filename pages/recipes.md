@@ -15,6 +15,11 @@ A great easy vegetarian recipe that's a real crowd-pleaser!
 
 An easy recipe to make delicious Potato Puncakes, Draniki!
 
+## [Lechon Manok](https://panlasangpinoy.com/lechon-manok-recipe/)
+[Archived Link](https://web.archive.org/web/20250000000000*/https://panlasangpinoy.com/lechon-manok-recipe/)
+
+A recipe to make a Filipino dish made with chicken.
+
 ## [Mississippi Mud Brownies](https://tastesbetterfromscratch.com/mississippi-mud-brownies/)
 [Archived Link](https://web.archive.org/web/20240227143637/https://tastesbetterfromscratch.com/mississippi-mud-brownies/)
 
