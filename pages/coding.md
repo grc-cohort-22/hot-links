@@ -14,3 +14,8 @@ A simple coding program with a graphical interface.
 [Archived Link] (https://web.archive.org/web/20210607193108/https://www.vulkan.org/tools)
 
 A website containing GPU resources for Vulkan.
+
+## [W3Schools](https://www.w3schools.com/)
+[Archived Link](https://web.archive.org/web/20251119180310/https://www.w3schools.com/)
+
+A website containing resources and information on common coding languages ranging from web development to Java, Python and so on.
