@@ -14,3 +14,8 @@ A simple coding program with a graphical interface.
 [Archived Link] (https://web.archive.org/web/20210607193108/https://www.vulkan.org/tools)
 
 A website containing GPU resources for Vulkan.
+
+## [CodeCombat](https://codecombat.com/)
+[Archived Link](Internet Archive is currently down, cannot provide archive link)
+
+A browser game to teach coding through the framework of a video game. Primarly uses psuedocode.
