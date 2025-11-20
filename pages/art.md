@@ -1,5 +1,10 @@
 # Art and Drawing Tutorials
 
+## [Conway's Game of Life](https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life#Examples_of_patterns)
+[Archived Link](https://web.archive.org/web/20250000000000*/https://en.wikipedia.org/wiki/Conway's_Game_of_Life#Examples_of_patterns)
+
+A page of examples of patterns that do various actions in Conway's Game of Life.
+
 ## [How to Draw a Cat](https://www.toadhollowstudio.com/wp_blog/draw-cat-step/)
 [Archived Link](http://web.archive.org/web/20240624174628/https://www.toadhollowstudio.com/wp_blog/draw-cat-step/)
 
