@@ -5,6 +5,11 @@
 
 A recipe of sweet, half-moon-shaped dumplings with cherry.
 
+## [Filipino Chicken Adobo](https://andrewzimmern.com/recipes/chicken-adobo/)
+[Archived Link](https://web.archive.org/web/20250908181420/https://andrewzimmern.com/recipes/chicken-adobo/)
+
+A bold, vinegary, and savory Filipino classic chicken-adobo.
+
 ## [Crustless Quiche with Spinach and Mushrooms](https://www.themediterraneandish.com/mushroom-spinach-crustless-quiche/)
 [Archived Link](https://web.archive.org/web/20240802010738/https://www.themediterraneandish.com/mushroom-spinach-crustless-quiche/)
 
