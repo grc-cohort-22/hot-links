@@ -10,6 +10,11 @@ A small visual tutorial on how to draw a cat.
 
 A small visual tutorial on how to draw a rat.
 
+## [How to Draw Fantastical Dragons with a Touch of Realism](https://www.clipstudio.net/how-to-draw/archives/156800)
+[Archived Link](https://web.archive.org/web/20250925220810/https://www.clipstudio.net/how-to-draw/archives/156800)
+
+A small visual tutorial on how to draw fantastical dragons with realistic features.
+
 ## [Mona Lisa Wikipedia](https://en.wikipedia.org/wiki/Mona_Lisa)
 [Archived Link](https://web.archive.org/web/20240804032632/https://en.wikipedia.org/wiki/Mona_Lisa)
 
