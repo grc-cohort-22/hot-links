@@ -20,6 +20,11 @@ A wikipedia article about the Mona Lisa
 
 A Tech/House mix I enjoy made by my cousin CJ!
 
+## [The Scream Wikipedia](https://en.wikipedia.org/wiki/The_Scream)
+[Archived Link](https://web.archive.org/web/20251012022954/https://en.wikipedia.org/wiki/The_Scream)
+
+A wikipedia article about the Scream painting.
+
 ## [Koi Watercolors](https://www.sakuraofamerica.com/product/koi-water-color-field-sketch-kit/)
 [Archived Link](https://web.archive.org/web/20240229180044/https://www.sakuraofamerica.com/product/koi-water-color-field-sketch-kit/)
 
