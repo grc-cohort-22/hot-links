@@ -24,3 +24,9 @@ A Tech/House mix I enjoy made by my cousin CJ!
 [Archived Link](https://web.archive.org/web/20240229180044/https://www.sakuraofamerica.com/product/koi-water-color-field-sketch-kit/)
 
 A travel watercolor kit that I enjoy using.
+
+## [Girl with a Pearl Earring](https://en.wikipedia.org/wiki/Girl_with_a_Pearl_Earring)
+[Archived Link](https://web.archive.org/web/20250224000000*/http://en.wikipedia.org:80/wiki/Girl_with_a_Pearl_Earring_(painting))
+
+A Wikipedia article about A Girl with a Pearl Earring painting. 
+
