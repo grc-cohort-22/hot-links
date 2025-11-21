@@ -24,3 +24,8 @@ A Tech/House mix I enjoy made by my cousin CJ!
 [Archived Link](https://web.archive.org/web/20240229180044/https://www.sakuraofamerica.com/product/koi-water-color-field-sketch-kit/)
 
 A travel watercolor kit that I enjoy using.
+
+## [Rotoscoping Animation Guide](https://garagefarm.net/blog/rotoscoping-animation-a-comprehensive-guide)
+[Archived Link – temporarily unavailable]([Place-Holder])
+
+A detailed guide on rotoscoping animation.
