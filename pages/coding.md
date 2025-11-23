@@ -1,5 +1,9 @@
 # Learning to Code
 
+## [CSS-TRICKS](https://css-tricks.com/)
+[Archive Link](https://web.archive.org/web/20251121085247/https://css-tricks.com/)
+A useful blog about web design and development.
+
 ## [Learn Git Branching](https://learngitbranching.js.org/)
 [Archived Link](https://web.archive.org/web/20241009005453/https://learngitbranching.js.org/)
 
