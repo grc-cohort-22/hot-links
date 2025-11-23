@@ -1,5 +1,10 @@
 # Recipes
 
+## [Banana Bread](https://cooking.nytimes.com/recipes/1024420-easy-banana-bread/)
+[Archived Link](https://web.archive.org/web/20250921085837/https://cooking.nytimes.com/recipes/1024420-easy-banana-bread)
+
+A simple and easy recipe for making tasty banana bread. 
+
 ## [Cherry Vareniki](https://www.sonyasanford.com/recipes/2023/5/30/cherry-vareniki)
 [Archived Link](https://web.archive.org/web/20240129220841/https://www.sonyasanford.com/recipes/2023/5/30/cherry-vareniki)
 
