@@ -1,5 +1,10 @@
 # Learning to Code
 
+## [Codecademy](https://www.codecademy.com/learn)
+[Archived Link](https://web.archive.org/web/20251012013157/https://www.codecademy.com/)
+
+This website has a vary good explanation of java fundamentals.
+
 ## [Learn Git Branching](https://learngitbranching.js.org/)
 [Archived Link](https://web.archive.org/web/20241009005453/https://learngitbranching.js.org/)
 
