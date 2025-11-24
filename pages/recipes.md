@@ -1,5 +1,10 @@
 # Recipes
 
+## [Bun Bo Hue](https://www.hungryhuy.com/bun-bo-hue-recipe/)
+[Archived Link](https://web.archive.org/web/20170708233202/http://www.hungryhuy.com/bun-bo-hue-recipe/?replytocom=27866)
+
+A Bún Bò Huế Recipe, a hidden gem of Vietnamese cuisine.  
+
 ## [Cherry Vareniki](https://www.sonyasanford.com/recipes/2023/5/30/cherry-vareniki)
 [Archived Link](https://web.archive.org/web/20240129220841/https://www.sonyasanford.com/recipes/2023/5/30/cherry-vareniki)
 
