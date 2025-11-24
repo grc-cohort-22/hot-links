@@ -5,7 +5,7 @@
 
 A small visual tutorial on how to draw a cat.
 
-## [How to Draw a Cute Chibi Naurto](https://www.drawinghowtodraw.com/stepbystepdrawinglessons/2018/10/how-to-draw-a-cute-chibi-naruto-easy-step-by-step-drawing-tutorial-for-kids-beginners/)
+## [How to Draw a Cute Chibi Naruto](https://www.drawinghowtodraw.com/stepbystepdrawinglessons/2018/10/how-to-draw-a-cute-chibi-naruto-easy-step-by-step-drawing-tutorial-for-kids-beginners/)
 [Archived Link](https://web.archive.org/web/20250805134331/https://www.drawinghowtodraw.com/stepbystepdrawinglessons/2018/10/how-to-draw-a-cute-chibi-naruto-easy-step-by-step-drawing-tutorial-for-kids-beginners/)
 
 A step by step tutorial on how to draw a chibi Naruto. 
