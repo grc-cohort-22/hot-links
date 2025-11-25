@@ -14,3 +14,8 @@ A simple coding program with a graphical interface.
 [Archived Link] (https://web.archive.org/web/20210607193108/https://www.vulkan.org/tools)
 
 A website containing GPU resources for Vulkan.
+
+## [Coding.lv](https://coding.lv/)
+[Archived Link] (https://web.archive.org/web/20250612143509/https://coding.lv/)
+
+A coding forum based in Latvian.
