@@ -5,6 +5,7 @@
 
 A small visual tutorial on how to draw a cat.
 
+
 ## [How to Draw a Rat](https://www.deviantart.com/nezupanda/art/Rat-Tutorial-290900060)
 [Archived Link](https://web.archive.org/web/20240627000346/https://www.deviantart.com/nezupanda/art/Rat-Tutorial-290900060)
 
@@ -21,6 +22,6 @@ A wikipedia article about the Mona Lisa
 A Tech/House mix I enjoy made by my cousin CJ!
 
 ## [Koi Watercolors](https://www.sakuraofamerica.com/product/koi-water-color-field-sketch-kit/)
-[Archived Link](https://web.archive.org/web/20240229180044/https://www.sakuraofamerica.com/product/koi-water-color-field-sketch-kit/)
+[Archived Link](https://web.archive.org/web/20240229180044/https://www.onceuponachef.com/recipes/quick-and-easy-dill-pickles.html)
 
 A travel watercolor kit that I enjoy using.
