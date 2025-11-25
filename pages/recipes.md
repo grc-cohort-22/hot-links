@@ -19,3 +19,9 @@ An easy recipe to make delicious Potato Puncakes, Draniki!
 [Archived Link](https://web.archive.org/web/20240227143637/https://tastesbetterfromscratch.com/mississippi-mud-brownies/)
 
 My grandmas mississippi mud recipe is a lot different. This one has marshmallows?
+
+## [Southern Smothered Oxtails](https://iheartrecipes.com/southern-smothered-oxtails/)
+
+[Archived Link](https://web.archive.org/web/*/https://iheartrecipes.com/southern-smothered-oxtails/)
+
+A Southern-style recipe for fall-off-the-bone oxtails smothered in a savory onion and garlic gravy.
