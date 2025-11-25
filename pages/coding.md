@@ -1,5 +1,10 @@
 # Learning to Code
 
+## [Cheat Sheet](https://docs.emmet.io/cheat-sheet/)
+[Archived Link](https://web.archive.org/web/20251003043545/https://docs.emmet.io/cheat-sheet/)
+
+A webpage listing many short and useful commands that can be used in VS Code!
+
 ## [Learn Git Branching](https://learngitbranching.js.org/)
 [Archived Link](https://web.archive.org/web/20241009005453/https://learngitbranching.js.org/)
 
